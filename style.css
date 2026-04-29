@@ -1,0 +1,63 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+.hero-section {
+  background-color: #3498db;
+  color: white;
+  padding: 80px 0;
+}
+.task-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  background-color: transparent;
+}
+.task-list-item:last-child {
+  border-bottom: none;
+}
+.delete-btn {
+  cursor: pointer;
+  color: #000000;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: none;
+  background: none;
+}
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+.carousel-caption h5 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+@media (max-width: 991px) {
+  .hero-section {
+    padding: 60px 0;
+  }
+  .carousel-item img {
+    height: 400px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    padding: 40px 0;
+  }
+  .card-img-top {
+    height: 200px;
+  }
+  .carousel-item img {
+    height: 250px;
+  }
+  .task-list-item {
+    padding: 10px;
+  }
+}

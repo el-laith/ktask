@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>title</title>
+    <link rel="stylesheet" href="bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm py-3">
+      <div class="container">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto pe-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#sec1">الرئيسية</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#sec2">مهامي</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec3">المشاريع</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec4">التقارير</a>
+            </li>
+          </ul>
+        </div>
+        <a class="navbar-brand fw-bold fs-3" href="#">Ktask</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+    </nav>
+
+    <section class="hero-section text-center" id="sec1">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-3">إدارة مهامك بسهولة</h1>
+        <p class="lead mb-4">نظم شغلك وتابع تقدمك في مكان واحد.</p>
+        <button
+          class="btn btn-light text-primary px-5 py-2 fw-bold rounded-pill"
+          id="#sec2"
+        >
+          ابدأ الآن
+        </button>
+      </div>
+    </section>
+
+    <div class="container mt-5" id="sec2">
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0 py-4">
+            <div class="card-body">
+              <h5 class="card-title fw-bold fs-4 mb-3">إدارة المهام</h5>
+              <p class="card-text text-muted">إنشاء وتنظيم المهام بسهولة</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0 py-4">
+            <div class="card-body">
+              <h5 class="card-title fw-bold fs-4 mb-3">متابعة الوقت</h5>
+              <p class="card-text text-muted">
+                تابع الوقت الذي تقضيه في المهام
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0 py-4">
+            <div class="card-body">
+              <h5 class="card-title fw-bold fs-4 mb-3">تقارير</h5>
+              <p class="card-text text-muted">تقارير تفصيلية عن تقدم العمل</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-5 pt-4" id="sec2">
+      <h2 class="text-center mb-4 fw-bold">مهامي</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="mb-3">
+            <input
+              type="text"
+              id="taskInput"
+              class="form-control form-control-lg text-center shadow-sm border-0"
+              placeholder="اكتب مهمة جديدة"
+            />
+          </div>
+          <button
+            id="addTaskBtn"
+            class="btn btn-primary w-100 mb-4 py-2 shadow-sm fs-5"
+          >
+            إضافة مهمة
+          </button>
+
+          <div id="taskList" class="bg-white shadow-sm rounded p-2">
+            <div class="task-list-item">
+              <span>تصميم موقع جديد</span>
+              <button class="delete-btn">x</button>
+            </div>
+            <div class="task-list-item">
+              <span>كتابة تقرير</span>
+              <button class="delete-btn">x</button>
+            </div>
+            <div class="task-list-item">
+              <span>مراجعة المستندات</span>
+              <button class="delete-btn">x</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-5 pt-4" id="sec3">
+      <h2 class="text-center mb-4 fw-bold">المشاريع</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&q=80"
+              class="card-img-top"
+              alt="إدارة المهام"
+            />
+            <div class="card-body text-center mt-2">
+              <h5 class="card-title fw-bold">إدارة المهام</h5>
+              <p class="card-text text-muted mb-4">
+                إنشاء وتنظيم المهام بسهولة.
+              </p>
+              <a href="#" class="btn btn-primary px-4">المزيد</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img
+              src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=500&q=80"
+              class="card-img-top"
+              alt="متابعة الوقت"
+            />
+            <div class="card-body text-center mt-2">
+              <h5 class="card-title fw-bold">متابعة الوقت</h5>
+              <p class="card-text text-muted mb-4">
+                تابع الوقت الذي تقضيه في المهام.
+              </p>
+              <a href="#" class="btn btn-primary px-4">المزيد</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img
+              src="https://images.unsplash.com/photo-1555421689-d68471e189f2?w=500&q=80"
+              class="card-img-top"
+              alt="تقارير"
+            />
+            <div class="card-body text-center mt-2">
+              <h5 class="card-title fw-bold">تقارير</h5>
+              <p class="card-text text-muted mb-4">
+                تقارير تفصيلية عن تقدم العمل.
+              </p>
+              <a href="#" class="btn btn-primary px-4">المزيد</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-5 pt-4 mb-5" id="sec4">
+      <h2 class="text-center mb-4 fw-bold">التقارير</h2>
+      <div
+        id="mainSlider"
+        class="carousel slide shadow rounded overflow-hidden"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#mainSlider"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#mainSlider"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#mainSlider"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1200&q=80"
+              class="d-block w-100"
+              alt="Slide 1"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h2 class="fw-bold">إدارة المهام</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80"
+              class="d-block w-100"
+              alt="Slide 2"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h2 class="fw-bold">متابعة المشاريع</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80"
+              class="d-block w-100"
+              alt="Slide 3"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h2 class="fw-bold">تقارير دقيقة</h2>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#mainSlider"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#mainSlider"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
